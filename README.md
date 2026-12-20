@@ -5,7 +5,7 @@
 - 🎓 Bacharel em Ciência da Computação (UNIJORGE)
 - 💼 Experiência em SaaS de gestão ambiental/ESG e em projeto internacional, em Portugal
 - 🚀 Criador do **Whalo**, um SaaS para professores de inglês, em produção
-- 📫 Aberto a vagas **júnior** (remoto ou Salvador) e a projetos freelance
+- 📫 Aberto a vagas **Júnior/Pleno** (remoto ou Salvador) e a projetos freelance
 
 ---
 
